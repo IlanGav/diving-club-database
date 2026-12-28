@@ -1,5 +1,7 @@
 # Diving club database
 
+> Part of my portfolio: [ilangav.github.io](https://ilangav.github.io/projects/diving-club.html)
+
 Design and implementation of the relational database of a scuba diving club, from the client's requirements to the SQL queries the club needs. First-semester project at IUT Montpellier-Sète (SAÉ S1.04, *Database design*, autumn 2025).
 
 ## The brief
@@ -42,7 +44,7 @@ On an Oracle database (the dates use the `DD-MM-YYYY` format):
 
 ## My contribution
 
-Team of four students. We designed the model together, then shared the writing of the creation script, the test data and the queries.
+Team of four students. I designed most of the model and wrote most of the SQL: the creation script, the test data and the queries.
 
 ## What I learned
 
